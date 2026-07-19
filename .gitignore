@@ -1,0 +1,24 @@
+# Go build artifacts
+/bin/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go tooling
+/vendor/
+
+# Wails / frontend (added starting Phase 2 GUI work)
+/frontend/dist/
+/frontend/node_modules/
+node_modules/
+build/
+
+# Local data / editor
+*.db
+*.log
+.vscode/
+.idea/
