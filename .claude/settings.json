@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"d:/Code/LanTransfer\" && mkdir -p .claude && { go build ./... && go vet ./... && go test ./...; } > .claude/last-test-run.log 2>&1; if [ $? -eq 0 ]; then echo '{\"systemMessage\": \"LanTransfer: go build/vet/test passed.\"}'; else echo '{\"systemMessage\": \"LanTransfer: go build/vet/test FAILED (see .claude/last-test-run.log).\"}'; fi",
+            "timeout": 60,
+            "statusMessage": "Running go build/vet/test..."
+          }
+        ]
+      }
+    ]
+  }
+}
